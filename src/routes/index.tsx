@@ -17,7 +17,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const PHOTO = "/aniket.jpg";
+const PHOTO = "/mypicture.jpg";
 
 const roles = ["Software Engineer", "ML Engineer", "Data Scientist", "Problem Solver"];
 const projects = [
@@ -164,7 +164,7 @@ function Index() {
           </h2>
           <p className="mx-auto mt-6 max-w-lg text-muted-foreground">Recruiting for summer 2027? I'd love to hear from you.</p>
           <div className="mt-12 flex flex-wrap justify-center gap-4">
-            <Magnetic><a href="mailto:aniketthakre2025@gmail.com" className="block rounded-full bg-primary px-10 py-5 text-lg font-semibold text-primary-foreground">aniketthakre2025@gmail.com ↗</a></Magnetic>
+            <Magnetic><a href="mailto:aniketthakre2025@gmail.com" className="block rounded-full bg-primary px-10 py-5 text-lg font-semibold text-primary-foreground">Email me ↗</a></Magnetic>
             <Magnetic><a href="https://www.linkedin.com/in/aniket-thakre/" target="_blank" rel="noreferrer" className="block rounded-full border px-10 py-5 text-lg hover:border-primary">LinkedIn ↗</a></Magnetic>
             <Magnetic><a href="https://github.com/ANIIIKKETT" target="_blank" rel="noreferrer" className="block rounded-full border px-10 py-5 text-lg hover:border-primary">GitHub ↗</a></Magnetic>
             {/* <Magnetic><a href="https://github.com/ANIIIKKETT" target="_blank" rel="noreferrer" className="block rounded-full border px-10 py-5 text-lg hover:border-primary">GitHub ↗</a></Magnetic> */}
@@ -174,7 +174,7 @@ function Index() {
       </main>
 
       <footer className="relative z-10 flex justify-between border-t px-6 py-6 font-mono text-xs text-muted-foreground md:px-12">
-        <span>© 2026 Aniket Thakre</span><span>Made in Gothenburg</span>
+        <span>© 2026 Aniket Thakre</span><span>Driven by curiosity.</span>
       </footer>
     </div>
   );
